@@ -31,9 +31,9 @@ The skill's first instructions to the agent:
 | ③ Antecedents | lines for this scene: come close and ask quietly with "please"; two acceptable choices; easy requests first; do it together, then fade |
 | ④ Shaping or rehearsal | a small-step ladder from what the child can do today, or a 2-minute pretend game played at a calm time |
 | ⑤ Praise | lines that are immediate, specific, age-matched, with touch, and no complaint tacked on the end |
-| ⑥ Planned ignoring | only where it fits: who really rewards the behaviour, a plan for the extinction burst and the later relapse, paired praise |
+| ⑥ What keeps it going | who really rewards the behaviour (grandparents and siblings included); planned ignoring only where it fits, with a plan for the extinction burst and the later relapse, and paired praise |
 | ⑦ Mild consequences | the four limits: rare, short, announced and calm, never using things you want them to love |
-| ⑧ Weekly plan | one page, a daily tally, and a five-row table for when the habit keeps coming back |
+| ⑧ Weekly plan | a fridge card (with the in-the-moment script for every adult when there's hitting), a daily tally, and a five-row table for when the habit keeps coming back |
 
 ## What's in the repo
 

@@ -3,6 +3,10 @@
 **Child:** ___ (age ___)　**Start:** ___　**Review on:** ___ (one week later)
 **The one habit this week:** ___ (in the parent's words)
 
+## In the moment (fill in if there's hitting, pushing or other danger; every adult does the same)
+
+> Block (hold the wrist like a cup, keep it low, let go when the arm relaxes) → one sentence: "___" → then: ___
+
 ## ① Checked first
 
 - Can't or won't: ___ (mostly can't yet / mostly won't / both)
@@ -30,7 +34,9 @@ Stranger test: could someone who doesn't know my child watch for a minute and te
   1. ___ (a small step they can do today)
   2. ___
   3. ___
-  4. ___ (the target)
+  4. ___
+  5. ___ (optional)
+  6. ___ (the target)
   Up a rung after about 3 good days in a row; if a rung fails, calmly step back down.
 - [ ] **Rehearsal game** (never happens, or always ends in a meltdown): game ___, ___ times a day, about 2 minutes, at a happy time. Pass mark: ___
 
@@ -44,10 +50,15 @@ Stranger test: could someone who doesn't know my child watch for a minute and te
 
 No caboosing: praise, then stop. No "why can't you do that every day?".
 
-## ⑥ Planned ignoring
+## ⑥ What keeps it going
+
+- What the child gets right after: attention / the thing they wanted / out of a task / a laugh → ___
+- Who provides it: ___　Who has to join in, and what to say to them: "___"
+
+**Planned ignoring:**
 
 - [ ] Not used (why: ___)
-- [ ] Used, only for ___ (a harmless behaviour). What really keeps it going: ___. Who has to join in: ___
+- [ ] Used, only for ___ (a harmless behaviour; hitting itself is never ignored)
   - While ignoring: stay ___, no eye contact, no words, neutral face, about ___ minutes
   - Days 2–3 may get worse (extinction burst): everyone agrees not to give in and not to blow up
   - If it pops up again after a quiet spell (spontaneous recovery): same response

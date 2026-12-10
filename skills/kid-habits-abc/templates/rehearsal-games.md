@@ -30,7 +30,7 @@ For when the good behaviour never shows up in real life, or the real moment alwa
 ## C. Start-line game (for stalling at the start of a task, ages ~5–9) / 「起跑线」游戏
 
 - Pretend trigger: "Pretend it's homework time and I say: time to start!"
-- Pass: within a set count (start at 10 seconds, tighten later), pencil on paper writing the first thing, even one letter.
+- Pass: pencil on paper, writing the first thing (even one letter), within the start time set in the plan's target (e.g. 2 minutes). Use a sand timer or a kitchen timer instead of counting out loud, so the game doesn't turn into more nagging; as a playful bonus, see if they can beat their own time.
 - Praise: "Pencil down and writing before I counted ten. That's the hardest bit done."
 - Level up: real worksheet, first question only; then first three. Pair with the shaping ladder in the plan.
 
@@ -41,7 +41,15 @@ For when the good behaviour never shows up in real life, or the real moment alwa
 - Praise: "You switched it off yourself, even though you wanted more."
 - Level up: real screen, short video, with a 5-minute warning beforehand.
 
-## E. Safe-stop game (for running toward roads or touching dangerous things) / 「停住」游戏
+## E. "No" game (for hitting or screaming when a request is refused, ages ~2½–6) / 「不行」游戏
+
+- Use it when the trigger is a refusal rather than a task: a toy in the shop, the phone, a sweet.
+- Pretend trigger: "Pretend you ask for my phone and I say: not now!" / 「假装你要手机，我说：现在不行！」
+- Pass: hands stay down; then the child picks one of two offered alternatives ("book or blocks?"). A grumble or "but I want it!" is fine.
+- Praise: "I said no, you were cross, and you chose the blocks. Hands stayed down the whole time!"
+- Variation for toddlers who grab or push when another child takes their toy: act it out with two teddies; the practised move is "hold on and say 'mine'" or "come and get a grown-up".
+
+## F. Safe-stop game (for running toward roads or touching dangerous things) / 「停住」游戏
 
 - Practise the three actions: **stop, step away, tell an adult**. Use a toy car as the "road", an empty bottle as the "medicine".
 - Pass: does all three without being reminded.
