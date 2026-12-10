@@ -39,6 +39,8 @@ Stranger test: could someone who doesn't know my child watch for a minute and te
 1. "___"
 2. "___"
 3. "___"
+4. "___" (optional)
+5. "___" (optional)
 
 No caboosing: praise, then stop. No "why can't you do that every day?".
 
@@ -54,7 +56,7 @@ No caboosing: praise, then stop. No "why can't you do that every day?".
 ## ⑦ Mild consequence
 
 - [ ] None needed this week
-- [ ] Agreed in advance: ___ (short, small, carried out calmly; never physical; never reading or writing as punishment)
+- [ ] Agreed in advance: ___ (short, small, carried out calmly; never physical; never reading, writing or sitting next to me as punishment)
 
 Praise at least 4–5 times as often as any consequence.
 

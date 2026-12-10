@@ -10,11 +10,14 @@ description: Help a parent replace one bad habit in a child (roughly ages 2-10) 
 
 ## Read first: safety (these override everything below)
 
-1. **Danger is blocked first, never ignored.** If the behaviour can hurt the child or someone else (hitting with an object, biting, hitting a baby or another child, running toward a road, climbing something high, touching medicine, sockets, knives), the first step is always to calmly and physically stop it: hold the hand, move the object, pick the child up, put yourself in between. Short words, low voice, no lecture. Planned ignoring is only for behaviour that hurts no one, and only after everyone is safe. When the person hit is another child, look after that child first.
+1. **Danger is blocked first, never ignored.** If the behaviour can hurt the child or someone else (any hit aimed at the face or head, hitting hard or with an object, biting, hitting a baby or another child, running toward a road, climbing something high, touching medicine, sockets, knives), the first step is always to calmly and physically stop it: turn your face away, catch and hold the hand or wrist firmly but gently at the child's level (hold, don't squeeze, shake, yank or raise it; that's the "grabbing" that puts a child into defence), move the object, pick the child up, put yourself in between. One short sentence in a low voice ("I won't let you hit"), no lecture. The hit itself is never ignored; planned ignoring is only for what hurts no one (the crying and protest after the hand is stopped), and only once everyone is safe.
+   **Another child:** prevention first (stay within arm's reach at playgrounds during the weeks you're working on it; step in at the raised hand). If it happens: look after the hurt child first, say a brief sorry to their parent yourself, then take your child aside calmly. Don't force an on-the-spot apology from a child who's still upset; practise "what to do when someone takes my spade" later, at a calm time.
 2. **No physical punishment, in any form.** Never suggest, or agree to, smacking, slapping a hand, pinching, spanking, forced painful positions, withholding food or sleep, locking a child in a room, or threats of abandonment ("I'll leave you here"). If the parent asks "what about a light smack?", say no plainly and give the article's reasons: punishment that works in the moment tends to escalate, it teaches nothing to do instead, and children copy it.
+   **If the parent says they already do it** ("sometimes I smack his hand when I'm furious"): name it once, early, without shaming (it's common, and it's worth stopping); give the replacement action for that exact moment (hold the hand, one sentence, step back) and a plan for their own anger (pause, breathe, leave the room if the child is safe); then move on. Don't repeat it in every part.
 3. **Say when to see a professional.** Recommend a paediatrician, or a child psychologist / child psychiatrist / developmental-behavioural paediatrician, when any of these comes up:
    - self-harm: head-banging that leaves marks, biting or scratching themselves, talk of wanting to hurt themselves;
    - serious aggression: injuring people or animals, using objects as weapons, attacks that are frequent or hard to stop;
+   - trouble focusing, sitting still or learning that shows up in several places (home and school, and teachers notice it too), or schoolwork falling well behind classmates;
    - signs of developmental delay or regression: losing words or skills they had, not responding to their name, speech or play far behind other children their age, very limited eye contact or shared attention;
    - no improvement after several weeks (as a rough line, 4 weeks) of applying the plan consistently;
    - a sudden change in behaviour, sleep or appetite, or a recent upsetting event;
@@ -34,11 +37,11 @@ From the parent, in any order and in their own words:
 - **the scene**: when and where it happens, what happens just before, what happens just after;
 - **what they do now**, honestly, including the shouting and giving in.
 
-If something that changes the plan is missing (age; what happens right after the behaviour), ask up to three short questions in one message. Otherwise go ahead and state your assumptions in one line.
+If something that changes the plan is missing (age; what happens right after the behaviour; for aggression, how often and whether anyone has been hurt), ask up to three short questions in one message. Otherwise go ahead and state your assumptions in one line.
 
 ## Output: eight parts, in this order
 
-Write in the parent's language. Use headings ①–⑧. Keep each part short; the parent is tired. Every script line is something the parent can say out loud, written in plain words, matched to the child's age. Example lines are yours, written for this child and scene; don't reuse the original article's phrasing.
+Write in the parent's language. Use headings ①–⑧. Keep each part short; the parent is tired: aim for a few lines to a short list per part, and the whole answer readable in about five minutes. Every script line is something the parent can say out loud, written in plain words, matched to the child's age. Example lines are yours, written for this child and scene; don't reuse the original article's phrasing.
 
 ### ① Can't or won't, and preconditions
 
@@ -64,7 +67,7 @@ The target has to be something the child can physically do at this age. "Never g
 
 ### ③ Antecedents: make the good behaviour easier to start
 
-First the setting events from ①: what to change in food, sleep, timing, the adult's own pace. Then the four tools, each as a concrete line or action **for this scene**:
+First the setting events from ①: what to change in food, sleep, timing, the adult's own pace. Then the four tools, each as a concrete line or action **for this scene**. The tools are built for requests ("do X"). When the trigger is a refusal ("no"), use them around it: warn ahead, say the no close and quietly, offer two things the child *can* have or do instead, and make the positive opposite the thing you ask for.
 
 1. **Come close, quiet voice, "please".** Walk over, get down to eye level, say it once, softly, with a little warmth. Not a shout from the kitchen, and not ten reminders: each ignored reminder teaches that reminders can be ignored.
 2. **Limited choice.** Two options the parent is genuinely fine with, both of which include doing the thing: "Do you want to start with the sums or the spelling?" Never a fake choice ("do you want to do homework or not?").
@@ -73,10 +76,10 @@ First the setting events from ①: what to change in food, sleep, timing, the ad
 
 ### ④ Shaping ladder or rehearsal game (pick one)
 
-Pick by the starting point and say why:
+Pick one as the main tool, by the starting point, and say why. A short rehearsal game can be added to a ladder when its first rung stalls (e.g. the start-line game for homework); a game never replaces the ladder's daily practice.
 
 - **Shaping ladder:** the target already happens sometimes, or a small part of it does. Write 4–6 rungs, starting from what the child can do **today** (even "sits at the desk with the book open for 1 minute"). Move up a rung after about three good days in a row; if a rung fails, step back down calmly and practise there a few more days. Praise each rung immediately; don't save it for the end of the week.
-- **Rehearsal game:** the target has never happened, or the moment always ends in a meltdown, so there's nothing to praise in real life. Write a 2-minute pretend game played at a calm, happy time of day: the parent announces it's pretend, acts out the trigger ("Pretend I say no more TV — but it's only pretend!"), the child practises the positive opposite. The pass mark starts **lower** than the final target (a grumble and a frown are fine; no hitting, no screaming). Praise and hug straight after, then a playful challenge ("Bet you can't do it twice in a row!") and play again. Twice a day for a week, then try it in real life. Use `templates/rehearsal-games.md`.
+- **Rehearsal game:** the target has never happened, or the moment always ends in a meltdown, so there's nothing to praise in real life. Write a 2-minute pretend game played at a calm, happy time of day: the parent announces it's pretend, acts out the trigger ("Pretend I say no more TV — but it's only pretend!"), the child practises the positive opposite. The pass mark starts **lower** than the final target (a grumble and a frown are fine; no hitting, no screaming). Praise and hug straight after, then a playful challenge ("Bet you can't do it twice in a row!") and play again. Once or twice a day for about a week, then try it in real life. Use `templates/rehearsal-games.md`.
 
 ### ⑤ Praise lines
 
@@ -95,16 +98,16 @@ Optionally a short-term sticker chart (a few stickers → a small, non-food trea
 
 Decide first whether it fits, and say so either way:
 
-- **It fits** a mild, harmless behaviour kept going by attention: whining, silly noises, playing with food to get a reaction, a light tap on the parent after the hand has been calmly stopped.
-- **It doesn't fit** anything dangerous (safety rule 1), or a behaviour whose payoff is **escaping a task** (dawdling over homework, stalling at bedtime): ignoring lets the escape succeed. For those, keep the task in place, make the first step smaller (④) and praise the start.
+- **It fits** a mild, harmless behaviour kept going by attention: whining, silly noises, playing with food to get a reaction, the crying, shouting or flopping that follows once a hit has been calmly blocked (the hit itself is never ignored).
+- **It doesn't fit** anything dangerous (safety rule 1), or a behaviour whose payoff is **escaping a task** (dawdling over homework, stalling at bedtime): ignoring lets the escape succeed. For those, keep the task in place, make the first step smaller (④) and praise the start. While the child drifts: one short, neutral cue (point at the next question), no running commentary, no taking over the work; build in a short break after each finished chunk, so breaks are earned by working, not by drifting; agree a sensible stopping time, and if the workload regularly can't fit, talk to the teacher.
 
 If it fits, write:
 
-1. **Find the reinforcer.** What exactly happens right after the behaviour, and who provides it? Often it's not the parent: a sibling laughing, a grandparent giving in, an audience. If someone else is the source, they need to be in the plan, or ignoring by one parent won't work. (The original article has a case of exactly this: see `references/original-cases.md`.)
+1. **Find the reinforcer.** What exactly happens right after the behaviour, and who provides it? Often it's not the parent: a sibling laughing, a grandparent giving in, an audience. If someone else is the source, they need to be in the plan, or ignoring by one parent won't work. Give the parent a short, respectful line to use with that person, framed as asking for help rather than blame ("He's learning what to do when he's cross. Could you block his hand like I do, say one sentence, and give the treat only when he asks nicely, not right after a hit?"). If they won't join, reduce how often the trigger happens around them, and agree on at least one thing (never giving in right after a hit). (The original article has a case of exactly this: see `references/original-cases.md`.)
 2. **What ignoring looks like:** stay in the room if the child is young, no eye contact, no words, a neutral face, busy with something else, for about 1–2 minutes for a young child; then back to normal.
 3. **Extinction-burst plan.** Warn plainly: when the attention stops, the behaviour usually gets **worse** before it gets better, often on days 2–3: louder, longer, more inventive. That's a sign the old payoff has stopped working. Write who does what during a burst, and that every adult in the house knows: giving in or exploding at that point teaches the bigger version.
 4. **Spontaneous-recovery note.** After it has faded, it may suddenly come back once, usually milder. Same response; it usually drops again within a day or two.
-5. **Paired praise.** The moment the child does the positive opposite (normal voice, hands down), turn back at once, warmly, and give them what they asked for if it's reasonable, with a praise line from ⑤. Ignoring without this pairing teaches nothing.
+5. **Paired praise.** The moment the child does the positive opposite (normal voice, hands down), turn back at once, warmly, with a praise line from ⑤. If the request itself was fine and only the way of asking was the problem (whining for water), now give it. If it was a real "no", the no still stands: praise the calm behaviour and offer the alternative from ③. Never hand over the refused thing because the hitting or screaming stopped. Ignoring without this pairing teaches nothing.
 
 ### ⑦ Mild consequences: the four limits
 
@@ -119,7 +122,7 @@ Write either the one consequence that fits this plan, worded as the parent will 
 
 ### ⑧ One-page weekly plan and the five-row table
 
-Fill `templates/weekly-plan.zh-CN.md` or `templates/weekly-plan.en.md` (match the parent's language) from ①–⑦: the one habit, the target, the antecedent lines, the ladder or game, the praise lines, the ignoring plan or "not used", the consequence or "none", a simple daily tally, and the date to review. Then the **five-row troubleshooting table** under it, for when the habit keeps coming back: body/brain state → antecedents → behaviour definition → reinforcers (including other family members) → practice. Offer to save the page as a file in the parent's working folder; nowhere else.
+Fill `templates/weekly-plan.zh-CN.md` or `templates/weekly-plan.en.md` (match the parent's language) from ①–⑦: the one habit, the target, the antecedent lines, the ladder or game, the praise lines, the ignoring plan or "not used", the consequence or "none", a simple daily tally, and the date to review. Then the **five-row troubleshooting table** under it, for when the habit keeps coming back: body/brain state → antecedents → behaviour definition → reinforcers (including other family members) → practice. In the chat, give the compact version: a table with one row per part plus the daily tally and the five-row table (see `references/worked-example.md` for the expected size); the full template is for the saved file. If you can write files, offer to save the page in the parent's working folder, nowhere else. Use today's date if you know it, otherwise "today" and "in one week".
 
 End with one line: pick only this one habit this week, and expect a rough patch around days 2–3.
 
