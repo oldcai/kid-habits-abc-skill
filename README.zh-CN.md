@@ -12,8 +12,8 @@ https://x.com/longhaiqwe123/status/2130276085396889927
 
 配套讲解视频，系列「改掉孩子坏习惯」共 3 节课（播放列表：https://www.youtube.com/playlist?list=PLew_lerQ5uAk）：
 - 第 1 节课 为什么越管越糟：https://youtu.be/1PVhakUWDYo
-- 第 2 节课 让好行为先发生（A 和 B）：（即将上线）
-- 第 3 节课 让好行为留下来（C）：（即将上线）
+- 第 2 节课 让好行为先发生（A 和 B）：https://youtu.be/fDiBS3MP1Gw
+- 第 3 节课 让好行为留下来（C）：https://youtu.be/7U5uOlT-5Mg
 
 ## 安全放在最前面
 

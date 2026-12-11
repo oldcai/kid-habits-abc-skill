@@ -12,8 +12,8 @@ This repo is an independent, reorganised write-up of the method in that public a
 
 Companion explainer videos, the three-lesson series 「改掉孩子坏习惯」 (in Chinese; playlist: https://www.youtube.com/playlist?list=PLew_lerQ5uAk):
 - Lesson 1, why more correcting makes it worse: https://youtu.be/1PVhakUWDYo
-- Lesson 2, make the good behavior happen first (A and B): (coming soon)
-- Lesson 3, make the good behavior stick (C): (coming soon)
+- Lesson 2, make the good behavior happen first (A and B): https://youtu.be/fDiBS3MP1Gw
+- Lesson 3, make the good behavior stick (C): https://youtu.be/7U5uOlT-5Mg
 
 ## Safety first
 
